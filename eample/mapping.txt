@@ -1,0 +1,149 @@
+```ndiff
+  Selalu berikan output dalam format JSON yang sesuai dengan stage yang sedang dikerjakan.
+  Sertakan field "raw_markdown" untuk rendering di frontend.
+  
+  Berdasarkan hasil brainstorming berikut:
+  - Main Idea: Ebook 'Nusantara di Dapur: 30 Resep Warisan Keluarga yang Mudah & Praktis'
++ - Objective: Membantu ibu-ibu menyajikan masakan Indonesia autentik dengan metode praktis, bahan mudah didapat, dan sesuai dengan gaya hidup modern. Meningkatkan kepercayaan diri ibu dalam memasak dan melestarikan resep tradisional untuk generasi muda.
++ - Target Audience: Ibu rumah tangga usia 25-45 tahun, tinggal di kota besar, sibuk tapi ingin menyajikan masakan rumahan sehat dan lezat untuk keluarga. Juga anak muda urban yang ingin belajar masakan tradisional dengan metode modern.
++ - Tone: Hangat, akrab, dan mengayomi seperti teman dekat atau kakak yang peduli. Bahasa sehari-hari, tidak terlalu formal, menggunakan sapaan seperti 'Bu', 'Kak', atau 'Sahabat Dapur'. Memberikan semangat dan dukungan dalam setiap langkah memasak.
++ 
++ # Task
++ Tolong buat mapping/outline untuk project ini dalam format JSON:
++ 
++ {
++   "outline": [
++     {
++       "title": "judul bagian 1",
++       "description": "deskripsi detail bagian ini",
++       "order": 1
++     },
++     {
++       "title": "judul bagian 2", 
++       "description": "deskripsi detail bagian ini",
++       "order": 2
++     }
++   ],
++   "contentFlow": ["langkah 1", "langkah 2", "langkah 3"],
++   "funnel": [
++     {
++       "stage": "awareness",
++       "content": "jenis konten untuk tahap awareness",
++       "objective": "tujuan di tahap ini"
++     }
++   ],
++   "raw_markdown": "# Content Mapping\n\n## Outline\n...\n\n## Content Flow\n...\n\n## Funnel Strategy\n..."
++ }
++ 
+```
+
+```ndiff
+  - Bahasa terlalu formal atau kaku
+  - Clickbait berlebihan yang menyesatkan
+  - Hard selling yang terlalu agresif
+  - Konten yang tidak relevan dengan audience
+  - Penggunaan jargon yang sulit dipahami
++ 
++ # Next Stage
+```
+
+```ndiff
+  }
+  ```
+  
+  # Output Format
+  {
+    "outline": [
+-     {
+-       "title": "judul bagian 1",
+-       "description": "deskripsi detail bagian ini",
+-       "order": 1
+-     },
+-     {
+-       "title": "judul bagian 2", 
+-       "description": "deskripsi detail bagian ini",
+-       "order": 2
+-     }
++     {
++       "title": "Pendahuluan: Memasak Warisan, Menyemai Cinta",
++       "description": "Pengenalan tentang pentingnya melestarikan resep keluarga dan manfaat memasak bersama anak. Menyentuh aspek emosional dan budaya.",
++       "order": 1
++     },
++     {
++       "title": "Bab 1: Bumbu Dasar & Teknik Memasak Praktis",
++       "description": "Panduan memilih bumbu, teknik dasar memasak, dan tips menyimpan bumbu agar tetap segar. Fokus pada efisiensi waktu.",
++       "order": 2
++     },
++     {
++       "title": "Bab 2: Sarapan Nusantara dalam 30 Menit",
++       "description": "Resep sarapan khas Indonesia yang cepat, sehat, dan disukai anak-anak. Contoh: Nasi Goreng Nusantara, Soto Ayam Instan, Martabak Mini.",
++       "order": 3
++     },
++     {
++       "title": "Bab 3: Lauk Praktis untuk Bekal & Makan Siang",
++       "description": "Resep lauk yang tahan lama, mudah dibuat dalam porsi besar, dan cocok untuk bekal sekolah atau kantor.",
++       "order": 4
++     },
++     {
++       "title": "Bab 4: Menu Makan Malam yang Menghangatkan",
++       "description": "Resep utama untuk makan malam keluarga, dengan variasi dari berbagai daerah di Indonesia. Fokus pada rasa autentik dan penyajian yang menarik.",
++       "order": 5
++     },
++     {
++       "title": "Bab 5: Camilan & Cemilan ala Rumahan",
++       "description": "Resep camilan sehat dan mengenyangkan untuk anak-anak dan keluarga. Termasuk ide camilan untuk acara keluarga.",
++       "order": 6
++     },
++     {
++       "title": "Bab 6: Minuman Khas Nusantara yang Menyegarkan",
++       "description": "Resep minuman tradisional yang menyehatkan dan cocok untuk berbuka puasa atau teman makan siang.",
++       "order": 7
++     },
++     {
++       "title": "Bab 7: Tips & Trik Membuat Masakan Lebih Cepat & Hemat",
++       "description": "Tips mengatur waktu memasak, belanja bahan murah, dan teknik memasak efisien untuk ibu-ibu sibuk.",
++       "order": 8
++     },
++     {
++       "title": "Bab 8: Memasak Bersama Anak: Aktivitas Seru & Edukatif",
++       "description": "Panduan mengajak anak memasak resep sederhana, mengenalkan budaya melalui makanan, dan membangun bonding keluarga.",
++       "order": 9
++     },
++     {
++       "title": "Penutup: Warisan yang Terus Hidup",
++       "description": "Refleksi tentang arti memasak dalam keluarga dan ajakan untuk terus melestarikan resep tradisional.",
++       "order": 10
++     }
+    ],
+-   "contentFlow": ["langkah 1", "langkah 2", "langkah 3"],
++   "contentFlow": [
++     "1. Menentukan tema ebook dan target audiens",
++     "2. Mengumpulkan resep keluarga dari berbagai daerah",
++     "3. Menyusun outline dan struktur ebook",
++     "4. Membuat foto dan video proses memasak",
++     "5. Menulis konten dengan tone yang hangat dan mengayomi",
++     "6. Membuat desain ebook yang menarik",
++     "7. Membuat konten promosi di media sosial",
++     "8. Meluncurkan ebook dan membagikan resep gratis",
++     "9. Mengumpulkan feedback dan membuat edisi lanjutan"
++   ],
+-   "funnel": [
++   "funnel": [
++     {
++       "stage": "awareness",
++       "content": "Konten edukatif tentang manfaat memasak bersama anak, tips memasak cepat, dan fakta budaya Indonesia. Format: reels, carousel, dan story.",
++       "objective": "Meningkatkan awareness tentang pentingnya melestarikan resep keluarga dan memperkenalkan ebook kepada audiens target"
++     },
++     {
++       "stage": "interest",
++       "content": "Konten teaser resep dari ebook, behind the scenes pembuatan ebook, dan testimonial ibu-ibu yang sudah mencoba resep.",
++       "objective": "Membangun ketertarikan dan kepercayaan terhadap ebook"
++     },
++     {
++       "stage": "desire",
++       "content": "Konten demo memasak resep dari ebook, before-after hasil masakan, dan diskon atau bonus khusus untuk pembeli awal.",
++       "objective": "Menciptakan keinginan untuk memiliki ebook"
++     },
++     {
++       "stage": "action",
++       "content": "Konten call-to-action langsung, link pembelian, dan reminder tentang benefit memiliki ebook.",

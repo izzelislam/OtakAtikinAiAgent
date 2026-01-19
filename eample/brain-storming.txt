@@ -1,0 +1,31 @@
+{
+  "mainIdea": "Ebook Resep Masakan Indonesia Praktis dan Ekonomis untuk Ibu-Ibu",
+  "objective": "Memberikan nilai kepada ibu-ibu dengan koleksi resep masakan Indonesia yang mudah dibuat, bahan-bahannya terjangkau, dan cocok untuk keseharian keluarga. Ebook ini juga bertujuan untuk memperkenalkan variasi menu yang sehat dan lezat agar ibu tidak bosan dalam memasak, serta membangun kepercayaan terhadap brand/content creator melalui konten yang bermanfaat.",
+  "targetAudience": "Ibu-ibu rumah tangga berusia 25–50 tahun, aktif di media sosial (terutama Facebook, Instagram, dan YouTube), mencari inspirasi masakan sehari-hari, peduli dengan kesehatan keluarga, dan memiliki budget terbatas namun ingin menyajikan makanan yang lezat dan bergizi.",
+  "tone": "Friendly, hangat, dan mengayomi seperti teman curhat yang penuh perhatian. Gunakan bahasa santai, menggunakan kata-kata seperti 'Bunda' atau 'Mbak', sertakan tips praktis dan trik dapur yang relatable.",
+  "raw_markdown": "# Project Brainstorming\n\n## Main Idea\nEbook Resep Masakan Indonesia Praktis dan Ekonomis untuk Ibu-Ibu\n\n## Objective\nMemberikan nilai kepada ibu-ibu dengan koleksi resep masakan Indonesia yang mudah dibuat, bahan-bahannya terjangkau, dan cocok untuk keseharian keluarga. Ebook ini juga bertujuan untuk memperkenalkan variasi menu yang sehat dan lezat agar ibu tidak bosan dalam memasak, serta membangun kepercayaan terhadap brand/content creator melalui konten yang bermanfaat.\n\n## Target Audience\nIbu-ibu rumah tangga berusia 25–50 tahun, aktif di media sosial (terutama Facebook, Instagram, dan YouTube), mencari inspirasi masakan sehari-hari, peduli dengan kesehatan keluarga, dan memiliki budget terbatas namun ingin menyajikan makanan yang lezat dan bergizi.\n\n## Tone\nFriendly, hangat, dan mengayomi seperti teman curhat yang penuh perhatian. Gunakan bahasa santai, menggunakan kata-kata seperti 'Bunda' atau 'Mbak', sertakan tips praktis dan trik dapur yang relatable."
+}
+
+
+{
+  "mainIdea": "Ebook 'Nusantara di Dapur: 30 Resep Warisan Keluarga yang Mudah & Praktis'",
+  "objective": "Membantu ibu-ibu menyajikan masakan Indonesia autentik dengan metode praktis, bahan mudah didapat, dan sesuai dengan gaya hidup modern. Meningkatkan kepercayaan diri ibu dalam memasak dan melestarikan resep tradisional untuk generasi muda.",
+  "targetAudience": {
+    "demographics": "Ibu rumah tangga usia 30-50 tahun, dari perkotaan hingga pedesaan, dengan tingkat pendidikan bervariasi, aktif di media sosial seperti Facebook dan WhatsApp.",
+    "behaviors": "Sering mencari resep praktis di internet, suka berbagi resep dengan teman dan keluarga, memprioritaskan kesehatan keluarga, dan mencari cara memasak yang efisien.",
+    "painPoints": [
+      "Kesulitan menemukan resep tradisional yang otentik tapi mudah diikuti",
+      "Bahan-bahan sulit didapatkan atau terlalu ribet",
+      "Instruksi resep yang terlalu teknis atau menggunakan jargon memasak",
+      "Tidak punya waktu banyak untuk memasak tapi ingin menyajikan makanan bergizi"
+    ],
+    "motivations": [
+      "Ingin menyajikan makanan sehat dan lezat untuk keluarga",
+      "Mencari cara melestarikan budaya kuliner Indonesia",
+      "Ingin diakui sebagai ibu yang pandai memasak di lingkungan sosialnya",
+      "Mencari aktivitas produktif dan memuaskan secara emosional"
+    ]
+  },
+  "tone": "Hangat, akrab, dan mengayomi seperti teman dekat atau kakak yang peduli. Bahasa sehari-hari, tidak terlalu formal, menggunakan sapaan seperti 'Bu', 'Kak', atau 'Sahabat Dapur'. Memberikan semangat dan dukungan dalam setiap langkah memasak.",
+  "raw_markdown": "# Project Brainstorming\n\n## Main Idea\n**'Nusantara di Dapur: 30 Resep Warisan Keluarga yang Mudah & Praktis'**\n\nEbook ini akan menjadi panduan memasak Indonesia yang menggabungkan keaslian rasa tradisional dengan kemudahan modern. Fokus pada resep-resep warisan keluarga yang sudah teruji, namun disajikan dengan langkah-langkah yang jelas dan bahan-bahan yang mudah ditemukan.\n\n## Objective\n1. **Memberdayakan ibu-ibu** dalam memasak tradisional dengan rasa yang otentik\n2. **Meningkatkan frekuensi masakan rumahan** dibandingkan makanan instan atau siap saji\n3. **Menciptakan kebanggaan budaya** melalui pelestarian resep keluarga\n4. **Membangun komunitas** ibu-ibu pecinta masakan Indonesia\n5. **Menghasilkan value** melalui ebook premium dengan harga terjangkau\n\n## Target Audience\n### Demographics\n- Ibu rumah tangga usia 30-50 tahun\n- Dari perkotaan hingga pedesaan\n- Tingkat pendidikan bervariasi\n- Aktif di Facebook, WhatsApp, dan komunitas ibu-ibu\n\n### Behaviors\n- Sering mencari resep di internet atau grup WhatsApp\n- Suka berbagi resep dan pengalaman memasak\n- Prioritas pada kesehatan keluarga dan kelezatan makanan\n- Mencari cara memasak yang efisien namun tetap berkualitas\n\n### Pain Points\n- Sulit menemukan resep tradisional yang otentik tapi mudah diikuti\n- Bahan-bahan sulit didapatkan atau proses memasak terlalu ribet\n- Instruksi resep yang terlalu teknis atau menggunakan jargon memasak\n- Tidak punya waktu banyak untuk memasak tapi ingin menyajikan makanan bergizi\n\n### Motivations\n- Ingin menyajikan makanan sehat dan lezat untuk keluarga\n- Mencari cara melestarikan budaya kuliner Indonesia\n- Ingin diakui sebagai ibu yang pandai memasak di lingkungan sosialnya\n- Mencari aktivitas produktif dan memuaskan secara emosional\n\n## Tone\n**Hangat, akrab, dan mengayomi**\n\n- Seperti teman dekat atau kakak yang peduli\n- Bahasa sehari-hari, tidak terlalu formal\n- Menggunakan sapaan seperti 'Bu', 'Kak', atau 'Sahabat Dapur'\n- Memberikan semangat dan dukungan dalam setiap langkah memasak\n- Memberikan tips-tips praktis berdasarkan pengalaman sehari-hari\n- Menyertakan cerita-cerita kecil di balik resep untuk menambah keterikatan emosional"
+}
